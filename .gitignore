@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local SQLite databases
+*.db
+*.db-journal
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+
+# System and logs
+.DS_Store
+.gemini/
+*.log
